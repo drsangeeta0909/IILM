@@ -1,0 +1,4 @@
+﻿Enter a number (or 'exit' to quit): 17 is a prime number
+Enter a number (or 'exit' to quit): 10 is not a prime number
+Enter a number (or 'exit' to quit): 23 is a prime number
+Enter a number (or 'exit' to quit): Goodbye!
